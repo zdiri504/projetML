@@ -1,0 +1,21 @@
+project:
+  name: "Football Score Prediction"
+  version: "1.0.0"
+
+data:
+  raw_path: "data/raw/european_soccer_data.csv"
+  processed_path: "data/processed/processed_data.csv"
+  
+model:
+  home_model_path: "models/model_home.pkl"
+  away_model_path: "models/model_away.pkl"
+  scaler_path: "models/scaler.pkl"
+  
+api:
+  host: "localhost"
+  port: 5000
+  debug: true
+  
+training:
+  test_size: 0.2
+  random_state: 42
